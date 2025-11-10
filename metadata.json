@@ -1,0 +1,7 @@
+{
+  "name": "Niche Directory Finder",
+  "description": "An application that helps users find local media directories for any niche, industry, or business using Google Gemini. It offers different search modes, including web search grounding, map-based search, and a deep analysis mode for complex queries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
